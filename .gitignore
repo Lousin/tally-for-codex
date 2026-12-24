@@ -1,0 +1,36 @@
+# Development
+node_modules/
+.DS_Store
+.vscode/
+.idea/
+*.log
+.npm/
+*.tsbuildinfo
+.env*
+coverage/
+.tmp/
+*.tmp
+# Personal usage, caches and generated snapshots
+.codex/
+sessions/
+archived_sessions/
+original-0.3.0/
+outputs/
+qa/
+*.jsonl
+*.jsonl.zst
+*.sqlite*
+*.db*
+*.zip
+*.html
+!src/app/index.html
+!build/usage/dist/app.html
+*data.json
+snapshot*.json
+limits.json
+openai-rates-v1.json
+*.pem
+# Local demo exports
+demo/
+
+!docs/demo.html

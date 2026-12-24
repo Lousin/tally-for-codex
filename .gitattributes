@@ -1,0 +1,5 @@
+* text=auto eol=lf
+build/** linguist-generated=true
+capi/** linguist-vendored=true
+docs/demo.html linguist-generated=true
+docs/images/*.svg linguist-generated=true

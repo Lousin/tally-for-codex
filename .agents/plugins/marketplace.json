@@ -1,0 +1,20 @@
+{
+  "name": "tally-for-codex",
+  "interface": {
+    "displayName": "Tally for Codex"
+  },
+  "plugins": [
+    {
+      "name": "usage",
+      "source": {
+        "source": "local",
+        "path": "./build/usage"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

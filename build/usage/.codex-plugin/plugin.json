@@ -1,0 +1,27 @@
+{
+  "name": "usage",
+  "version": "0.3.0",
+  "description": "Codex 本地用量看板，支持按周限额统计。",
+  "author": {
+    "name": "Tally for Codex contributors"
+  },
+  "homepage": "https://github.com/Lousin/tally-for-codex",
+  "license": "AGPL-3.0-or-later",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Tally",
+    "shortDescription": "查看周限额、每次模型请求与 API 等价费用",
+    "longDescription": "从左侧更多菜单打开 Tally，或从会话面板进入。展示请求、缓存、Token、额度及等价费用。",
+    "developerName": "Tally for Codex",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "defaultPrompt": [
+      "@Usage how much of my limit is left?"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+import { readFile,writeFile } from 'node:fs/promises';
+import { snapshotHtml } from './snapshot-html.mjs';
+import { range,sum } from '../src/app/board.js';
+const data=JSON.parse(await readFile(process.argv[2],'utf8'));
+const [start,end]=range(data,{period:'0'});
+const selected=x=>x.t>=start&&x.t<end;
+data.rows=data.rows.filter(selected);
+data.issues=data.issues.filter(selected);
+data.periods=[];
+delete data.count;
+const html=await snapshotHtml(data);
+await writeFile(process.argv[3],html,{mode:0o600});
+console.log(new Date(data.now).toLocaleString(),sum(data.rows));

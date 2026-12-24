@@ -1,0 +1,29 @@
+{
+  "name": "tally-for-codex",
+  "version": "2.2.2",
+  "description": "A local Codex dashboard for quotas, individual requests, cached tokens and API-equivalent costs.",
+  "license": "AGPL-3.0-or-later",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs --out build/usage",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "smoke": "node scripts/verify.mjs",
+    "test": "node scripts/tests.mjs && node scripts/viewport-tests.mjs",
+    "demo": "node scripts/demo.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.7.5",
+    "@modelcontextprotocol/sdk": "^1.31.0",
+    "@openai/mcp-extensions": "0.1.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "esbuild": "^0.28.1",
+    "typescript": "^5.9.3"
+  }
+}
